@@ -1,38 +1,85 @@
-.App {
-  text-align: center;
+/* Estilos globales - Colores institucionales SOLOCAR */
+:root {
+  --rojo-oscuro: #730d15;
+  --rojo: #d92534;
+  --gris-claro: #f2f2f2;
+  --gris: #88898c;
+  --negro: #0d0d0d;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+body {
+  background-color: var(--gris-claro);
+  color: var(--negro);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.app {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  min-height: 100vh;
+}
+
+.contenido-principal {
+  flex: 1;
+  padding: 30px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Botones */
+.boton-principal {
+  background-color: var(--rojo);
   color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+.boton-principal:hover {
+  background-color: var(--rojo-oscuro);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Tarjetas */
+.tarjeta {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Titulos de seccion */
+.titulo-seccion {
+  color: var(--rojo-oscuro);
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 3px solid var(--rojo);
+  padding-bottom: 10px;
+}
+
+/* Mensajes */
+.mensaje-exito {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 15px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.mensaje-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 15px;
+  border-radius: 4px;
+  margin: 10px 0;
 }
